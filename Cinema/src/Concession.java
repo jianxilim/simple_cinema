@@ -5,7 +5,7 @@ public class Concession {
     private String name;
     private double price;
     private int stock;
-    private String category;
+    private String category; 
 
     public Concession(String id, String name, double price, int stock, String category) {
         this.id = id;
