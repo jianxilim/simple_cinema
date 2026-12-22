@@ -50,3 +50,4 @@ public class Concession {
         return String.format("%s | %-15s | RM%.2f | Stock: %d", id, name, price, stock);
     }
 }
+ 
