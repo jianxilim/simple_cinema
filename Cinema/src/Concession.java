@@ -2,7 +2,7 @@ import java.io.*;
 
 public class Concession {
     private String id;
-    private String name;
+    private String name; 
     private double price;
     private int stock;
     private String category; 
